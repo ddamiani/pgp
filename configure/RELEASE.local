@@ -15,7 +15,7 @@
 # Define the version strings for all needed modules
 # ==========================================================
 EVENT2_MODULE_VERSION   = R6.0.2
-TIMESYNC_MODULE_VERSION = R3.0.0
+TIMESYNC_MODULE_VERSION = R3.1.0
 
 # ==========================================================
 # External Support module path definitions
@@ -39,5 +39,3 @@ EPICS_BASE = $(EPICS_SITE_TOP)/base/$(BASE_MODULE_VERSION)
 # Check for invalid or undefined EPICS_BASE
 -include $(TOP)/../../EPICS_BASE.check
 
-#MY_MODULES=/reg/neh/home4/mcbrowne/trunk12/modules
-#EVENT2=$(MY_MODULES)/event2-git
